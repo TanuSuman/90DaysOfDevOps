@@ -48,15 +48,15 @@ Useful commands:
 
 Command| Purpose
 
-"ps aux"| View running processes
+- "ps aux"| View running processes
 
-"top"| Monitor CPU and memory usage
+- "top"| Monitor CPU and memory usage
 
-"free -h"| Check memory usage
+- "free -h"| Check memory usage
 
-"df -h"| Check disk space
+- "df -h"| Check disk space
 
-"ip addr"| View network interfaces and IP addresses
+- "ip addr"| View network interfaces and IP addresses
 
 Conclusion:
 
