@@ -47,10 +47,15 @@ Useful commands:
 5. Five Daily Linux Commands
 
 Command| Purpose
+
 "ps aux"| View running processes
+
 "top"| Monitor CPU and memory usage
+
 "free -h"| Check memory usage
+
 "df -h"| Check disk space
+
 "ip addr"| View network interfaces and IP addresses
 
 Conclusion:
